@@ -1,11 +1,11 @@
 <Solution>
   <Folder Name="/src/">
-    <Project Path="src/Employee.Api/Employee.Api.csproj" />
-    <Project Path="src/Employee.Application/Employee.Application.csproj" />
-    <Project Path="src/Employee.Client/Employee.Client.csproj" />
-    <Project Path="src/Employee.Contracts/Employee.Contracts.csproj" />
-    <Project Path="src/Employee.Domain/Employee.Domain.csproj" />
-    <Project Path="src/Employee.Infrastructure/Employee.Infrastructure.csproj" />
+    <Project Path="src/Employee.Api/EmployeeManagement.Api.csproj" />
+    <Project Path="src/Employee.Application/EmployeeManagement.Application.csproj" />
+    <Project Path="src/Employee.Client/EmployeeManagement.Client.csproj" />
+    <Project Path="src/Employee.Contracts/EmployeeManagement.Contracts.csproj" />
+    <Project Path="src/Employee.Domain/EmployeeManagement.Domain.csproj" />
+    <Project Path="src/Employee.Infrastructure/EmployeeManagement.Infrastructure.csproj" />
   </Folder>
   <Folder Name="/tests/">
     <Project Path="tests/Employee.UnitTests/Employee.UnitTests.csproj" />

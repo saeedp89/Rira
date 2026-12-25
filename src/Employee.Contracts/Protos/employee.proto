@@ -1,0 +1,67 @@
+syntax = "proto3";
+
+option csharp_namespace="Employee.Contracts";
+import "google/protobuf/empty.proto";
+package employee;
+
+
+service EmployeeService{
+
+	rpc GetEmployee(GetEmployeeRequest)
+		returns (EmployeeResponse);
+
+	rpc GetEmployees(google.protobuf.Empty)
+		returns (GetEmployeesResponse);
+
+	rpc CreateEmployee(CreateEmployeeRequest)
+		returns (EmployeeResponse);
+
+	rpc UpdateEmployee(UpdateEmployeeRequest)
+		returns (EmployeeResponse);
+
+	rpc DeleteEmployee(DeleteEmployeeRequest)
+		returns (google.protobuf.Empty);
+}
+
+message Date{
+	int32 year = 1;
+	int32 month = 2;
+	int32 day = 3;
+
+}
+message Employee{
+	int64 id = 1;
+	string first_name = 2;
+	string last_name = 3;
+	string national_code = 4;
+	Date birthday = 5;
+}
+message GetEmployeeRequest{
+	int64 id = 1;
+}
+message GetEmployeesResponse{
+	repeated Employee employees=1;	
+}
+
+message CreateEmployeeRequest{
+
+	string first_name = 1;
+	string last_name = 2;
+	string national_code = 3;
+	Date birthday=4;
+}
+message UpdateEmployeeRequest{
+
+	int64 id = 1;
+	string first_name = 2;
+	string last_name = 3;
+	string national_code = 4;
+	Date birthday = 5;
+}
+message DeleteEmployeeRequest{
+	int64 id = 1;
+
+}
+message EmployeeResponse{
+	Employee employee = 1;
+}

@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+	<ItemGroup>
+		<ProjectReference Include="..\Employee.Infrastructure\EmployeeManagement.Infrastructure.csproj" />
+		<ProjectReference Include="..\Employee.Contracts\EmployeeManagement.Contracts.csproj" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Grpc.AspNetCore" Version="2.85.0" />
+
+		    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.4"  />
+	</ItemGroup>
+
+	<PropertyGroup>
+		<TargetFramework>net10.0</TargetFramework>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Platforms>AnyCPU;x64</Platforms>
+	</PropertyGroup>
+
+</Project>

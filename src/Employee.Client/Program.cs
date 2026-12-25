@@ -1,1 +1,5 @@
-﻿Console.WriteLine("Hello, World!");
+﻿using Employee.Contracts;
+using Grpc.Core;
+
+Console.WriteLine("Hello, World!");
+
