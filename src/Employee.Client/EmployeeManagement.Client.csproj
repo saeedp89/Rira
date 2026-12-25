@@ -14,6 +14,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <Platforms>AnyCPU;x64</Platforms>
+    <StartupObject>EmployeeManagement.Client.Program</StartupObject>
   </PropertyGroup>
 
 </Project>
