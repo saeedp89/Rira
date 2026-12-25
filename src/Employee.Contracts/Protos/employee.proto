@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-option csharp_namespace="Employee.Contracts";
+option csharp_namespace="EmployeeManagement.Contracts";
 import "google/protobuf/empty.proto";
 package employee;
 

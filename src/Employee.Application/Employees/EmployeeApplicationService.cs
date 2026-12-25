@@ -50,7 +50,7 @@ public class EmployeeApplicationService(IEmployeeRepository repository) : IEmplo
         return MapToDto(employee);
     }
 
-    public async Task<bool?> DeleteEmployeeCommand(DeleteEmployeeCommand command, CancellationToken token)
+    public async Task<bool> DeleteEmployeeAsync(DeleteEmployeeCommand command, CancellationToken token)
     {
         var employee = await repository.GetByIdAsync(command.Id, token);
         if (employee is null)
